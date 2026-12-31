@@ -1,16 +1,16 @@
 {
  "name": "Котости",
- "description": "Иконки-котики на рабочем столе: выбери оранжевого или серого кота.",
+ "description": "Котости.",
  "packages": [
   {
    "id": "com.kotosti.icons",
    "name": "Котости",
-   "version": "1.0",
+   "version": "1.1",
    "author": "dfilin787",
-   "description": "Все иконки на рабочем столе становятся котиками. В настройках выбери: Оранжевый или Серый.",
+   "description": "Котости.",
    "section": "Home Screen",
-   "file": "packages/com.kotosti.icons-1.0.json",
-   "sha256": "68cc8de5d9d4743cddb9a918835a30cb88b131f611a23f2df63c14f63866695e",
+   "file": "packages/com.kotosti.icons-1.1.json",
+   "sha256": "9aa6bd595c5ab4ba773bc9b27f7e14e616591fbecc03c06c3a2f0150e9424094",
    "icon": "icons/com.kotosti.icons.png"
   }
  ],
