@@ -5,12 +5,12 @@
   {
    "id": "com.kotosti.icons",
    "name": "Котости",
-   "version": "1.8",
+   "version": "1.9",
    "author": "dfilin787",
    "description": "Котости.",
    "section": "Home Screen",
-   "file": "packages/com.kotosti.icons-1.8.json",
-   "sha256": "0a59aae48d1e6ccaf8532cb64ee8fce74996172d112e7ee53171363ca6161919",
+   "file": "packages/com.kotosti.icons-1.9.json",
+   "sha256": "940ac0a982af9a26cb2d69c17006b62045c7334d8b81a0b2172c4a035f693a7a",
    "icon": "icons/com.kotosti.icons.png"
   }
  ],
